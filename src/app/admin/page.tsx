@@ -1,0 +1,1 @@
+export default function AdminPage(){ return <main className="shell"><p className="eyebrow">MI PEQUEÑO CAJÓN</p><h1>Detrás<br/><em>del cajón</em></h1><p className="intro">El panel de administración todavía no está habilitado.</p><p>El acceso se conectará a Supabase con permisos de administrador y superadministrador.</p><a href="/">Volver al blog</a></main>; }
